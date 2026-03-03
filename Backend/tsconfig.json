@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "CommonJS",            // เปลี่ยนจาก NodeNext เป็น CommonJS
+    "moduleResolution": "Node",      // เปลี่ยนจาก NodeNext เป็น Node
+    "verbatimModuleSyntax": false,   // ปิดตัวนี้ หรือลบออกไปเลย
+    "esModuleInterop": true, 
+    "skipLibCheck": true,
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "strict": true
+  },
+  "include": ["src/**/*"]
+}
